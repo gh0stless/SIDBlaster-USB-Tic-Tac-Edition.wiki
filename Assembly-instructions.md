@@ -12,7 +12,7 @@ For the assembly, some experience in soldering is required. Under all circumstan
 * meter
 * wooden toothpick
 
-Assembly Steps: 
+#### Assembly Steps: 
 1.	equip FT232 chip (U2); the following pin numbers must be soldered up: 1; 4; 5; 7; 12; 15; 16; 17; 18; 20; 21; 23; 25 .
 hint: subsequently check the right connections according to the circuit diagram with a multimeter  ("wiring test") 
 Please note: For correct operation, pin 26 must be switched on mass. This was forgotten in the layout of revision 1.2 . Therefore, bridge pin 25 with pin 26.
