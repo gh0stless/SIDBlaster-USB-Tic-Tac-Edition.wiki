@@ -35,8 +35,8 @@ hint: subsequently check the right connections according to the circuit diagram 
 18.	IC socket for SID: cut connections with side cutter, sand smooth
 19.	solder in the two parts of the socket
 20.	test: set JP1 and mesure voltage at the SID socket (must be 9V now) 
-21.	flash FT232 Template: software tool "FT Prog" by  FTDI required. Connect circuit board, start FT Prog, scan for device, load template (Git-Hub), right click on Device ->Apply Template. Then click "program" and program.
-22.	flash PIC uC: A programming device like PicIt 3 is needed, possibly build adapter cable, software: MPLAB IPE.
+21.	**flash FT232 Template:** software tool "FT Prog" by  FTDI required. Connect circuit board, start FT Prog, scan for device, load template (Git-Hub), right click on Device ->Apply Template. Then click "program" and program.
+22.	**flash PIC uC:** A programming device like PicIt 3 is needed, possibly build adapter cable, software: MPLAB IPE.
 23.	Test: connect circuit board and start ACIDPlayer, play Tune, Sidblaster should be recognized and red LED should be on
 24.	equip C70, C71 (470pFs) 
 25.	equip C72,C73 (22nFs) 
