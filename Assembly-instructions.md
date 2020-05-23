@@ -2,15 +2,15 @@
 
 For the assembly, some experience in soldering is required. Under all circumstances, you’ll likely need:
 
-• soldering station with a normal and a pointed soldering tip
-• working lamp with magnifier
-• flux pen
-• tweezers
-• small side cutter 
-• isopropyl alcohol
-• brush
-• meter
-• wooden toothpick
+* soldering station with a normal and a pointed soldering tip
+* working lamp with magnifier
+* flux pen
+* tweezers
+* small side cutter 
+* isopropyl alcohol
+* brush
+* meter
+* wooden toothpick
 
 Assembly Steps: 
 1.	equip FT232 chip (U2); the following pin numbers must be soldered up: 1; 4; 5; 7; 12; 15; 16; 17; 18; 20; 21; 23; 25 .
