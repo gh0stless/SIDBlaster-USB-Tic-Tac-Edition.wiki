@@ -34,24 +34,24 @@ hint: subsequently check the right connections according to the circuit diagram 
 17.	test: connect current source, blue LED must be on; measure voltage between pin 14 (GND) and pin 28 (+12V) of U3 (SID)
 18.	IC socket for SID: cut connections with side cutter, sand smooth
 19.	solder in the two parts of the socket
-22.	test: set JP1 and mesure voltage at the SID socket (must be 9V now) 
-23.	flash FT232 Template: software tool "FT Prog" by  FTDI required. Connect circuit board, start FT Prog, scan for device, load template (Git-Hub), right click on Device ->Apply Template. Then click "program" and program.
-24.	flash PIC uC: A programming device like PicIt 3 is needed, possibly build adapter cable, software: MPLAB IPE.
-25.	Test: connect circuit board and start ACIDPlayer, play Tune, Sidblaster should be recognized and red LED should be on
-26.	equip C70, C71 (470pFs) 
-27.	equip C72,C73 (22nFs) 
-28.	equip C80,C81 (1800pFs)
-29.	equip C82,C83 (2,2nFs)
-30.	equip R12, R8 (1K) 
-31.	equip R14, R9 (10K) 
-32.	equip C18  (1000pFs)
-33.	equip C8, C9 (100nFs) 
-34.	set jumper JP1: red ; JP4 & JP5: green; JP2 & JP3: blue; JP6: white
-35.	equip T1, cosider polarity according to data sheet (can be different from equipment imprint!)
-36.	equip C77, C79 (10uFs, bipolar), polarity irrelevant
-37.	solder on jack sockets
-38.	measure voltage again 
-39.	install SID 
-40.	check jumper
-41.	connect to personal computer and test with ACID player.
-42.	The answer to all questions  
+20.	test: set JP1 and mesure voltage at the SID socket (must be 9V now) 
+21.	flash FT232 Template: software tool "FT Prog" by  FTDI required. Connect circuit board, start FT Prog, scan for device, load template (Git-Hub), right click on Device ->Apply Template. Then click "program" and program.
+22.	flash PIC uC: A programming device like PicIt 3 is needed, possibly build adapter cable, software: MPLAB IPE.
+23.	Test: connect circuit board and start ACIDPlayer, play Tune, Sidblaster should be recognized and red LED should be on
+24.	equip C70, C71 (470pFs) 
+25.	equip C72,C73 (22nFs) 
+26.	equip C80,C81 (1800pFs)
+27.	equip C82,C83 (2,2nFs)
+28.	equip R12, R8 (1K) 
+29.	equip R14, R9 (10K) 
+30.	equip C18  (1000pFs)
+31.	equip C8, C9 (100nFs) 
+32.	set jumper JP1: red ; JP4 & JP5: green; JP2 & JP3: blue; JP6: white
+33.	equip T1, cosider polarity according to data sheet (can be different from equipment imprint!)
+34.	equip C77, C79 (10uFs, bipolar), polarity irrelevant
+35.	solder on jack sockets
+36.	measure voltage again 
+37.	install SID 
+38.	check jumper
+39.	connect to personal computer and test with ACID player.
+
