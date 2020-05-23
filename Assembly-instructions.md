@@ -1,4 +1,4 @@
-Assembly instructions Sidblaster-USB TicTac Rev. 1.2
+### Assembly instructions Sidblaster-USB TicTac Rev. 1.2
 
 For the assembly, some experience in soldering is required. Under all circumstances, you’ll likely need:
 •	soldering station with a normal and a pointed soldering tip
