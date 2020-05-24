@@ -15,3 +15,4 @@ SIDBlaster TicTac is based upon “SIDBlaster-USB“, and is 100% compatible wit
 * Professional 6,3mm mono audio jack sockets
 * Cozy blue power LED
 * red TX/RX-LED (Rev.1.2)
+* prepared for read access
