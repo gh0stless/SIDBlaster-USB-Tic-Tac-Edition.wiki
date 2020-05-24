@@ -1,8 +1,13 @@
-Download the hardsid.dll from https://github.com/gh0stless/SIDBlaster-USB-Tic-Tac-Edition 
-Copy the suitable DLL (32bit or 64bit) in the program folder of the program you want to use (64bit is only needed for the 64bit version of Vice)
+#### FTDI driver
+The SIDBlaster is recognised by Windows as a “USB Serial Converter”.
+It may be recognized as a COMx device with ports (in Device Manager). Edit: Your Sidblaster have to be flashed correctly with the ftdi prog tool and the template from the SIDBlaster project in this case. The actual hardsid.dll don't accept incorrect flashed SIDBlasters.
+With older versions of Windows, installation of a driver by FTDI may be necessary, available at: [FTDI](http://www.ftdichip.com/Drivers/D2XX.htm)
 
 #### hardsid.dll
-Is the “driver” of the SIDBlaster, so to say. It comprises a reprogrammed DLL of the Hardsid, thus, software programmed for the Hardsid becomes compatible for the SIDBlaster. The source code is available on request.
+Is the “driver” of the SIDBlaster, so to say. It comprises a reprogrammed DLL of the Hardsid, thus, software programmed for the Hardsid becomes compatible for the SIDBlaster.
+
+Download the hardsid.dll from https://github.com/gh0stless/SIDBlaster-USB-Tic-Tac-Edition 
+Copy the suitable DLL (32bit or 64bit) in the program folder of the program you want to use (64bit is only needed for the 64bit version of Vice)
 
 #### Vice64
 The famous C64 emulator supports up to 3 SIDBlasters. In the simplest case, you now have a C64 with original sound. But you can also use the SIDBlaster with Vice64 as a MIDI expander, by activating the MIDI emulation, and load a synthesizer program like Station64. 
