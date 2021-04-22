@@ -1,5 +1,5 @@
 * [Home](Home)
-* [Assembly instructions](Assembly instructions)
+* ["Assembly instructions"](Assembly instructions)
 * [Software](Software)
      - [windows](Windows)
      - [linux](Linux)
