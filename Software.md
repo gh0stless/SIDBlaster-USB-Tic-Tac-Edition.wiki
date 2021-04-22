@@ -4,7 +4,7 @@ It may be recognized as a COMx device with ports (in Device Manager). Edit: Your
 With older versions of Windows, installation of a driver by FTDI may be necessary, available at: [FTDI](http://www.ftdichip.com/Drivers/D2XX.htm)
 
 #### hardsid.dll
-Is the “driver” of the SIDBlaster, so to say. It comprises a reprogrammed DLL of the Hardsid, thus, software programmed for the Hardsid becomes compatible for the SIDBlaster.
+Is the “driver” of the SIDBlaster, so to say. It comprises a reprogrammed DLL of the Hardsid, thus, software programmed for the Hardsid becomes compatible for the SIDBlaster. Originally created by Stein Pedersen, the library was ported for MACOS and Linux by Ken Handel in 2021.
 
 Download the hardsid.dll from https://github.com/gh0stless/SIDBlaster-USB-Tic-Tac-Edition 
 Copy the suitable DLL (32bit or 64bit) in the program folder of the program you want to use (64bit is only needed for the 64bit version of Vice)
@@ -22,9 +22,10 @@ Good SID player; suitable as a jukebox because of playlists
 Tracker. Support still not perfect 
 
 #### AIASS
-A Max/MSP-extension to make a SID synthesizer available in Max/MSP or Max4Live. A VST is also available.
+A Max/MSP-extension to make a SID synthesizer available in Max/MSP or Max4Live. A VST is also available. Available for Windows, MACOS and Linux.
 
 #### Cloando‘s C64 Forever
 Also compatible. Just copy the hardsid.dll in the file of Vice. Then, enter"-sidenginemodel hardsid" in the option „custom parameters“.  
 
 #### JSIDPlay2 4.0
+JSIDPlay2 is a fantastic C64 content media player. In the current version it has the best SIDBlaster support. It may not be as handy as ACID64, but once you have familiarized yourself with it, it is a very powerful and comprehensive program. Available for Windows, MACOS and Linux.
