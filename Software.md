@@ -25,7 +25,7 @@ Tracker. Only Windows.
 A Max/MSP-extension to make a SID synthesizer available in Max/MSP or Max4Live. A VST is also available. Available for Windows, MACOS and Linux.
 
 #### Cloando‘s C64 Forever
-Also compatible. Just copy the hardsid.dll in the file of Vice. Then, enter"-sidenginemodel hardsid" in the option „custom parameters“. C64 Forever is Windows Only. 
+Also compatible. Just copy the hardsid.dll in the folder of Vice. Then, enter"-sidenginemodel hardsid" in the option „custom parameters“. C64 Forever is Windows Only. 
 
 #### JSIDPlay2 4.0
 JSIDPlay2 is a fantastic C64 content media player. In the current version it has the best SIDBlaster support. It may not be as handy as ACID64, but once you have familiarized yourself with it, it is a very powerful and comprehensive program. Available for Windows, MACOS and Linux.
