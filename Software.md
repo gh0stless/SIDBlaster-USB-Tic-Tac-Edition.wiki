@@ -18,7 +18,7 @@ Best SIDBlaster support, if you have several devices you can even play stereo an
 #### SidPlay2
 Good SID player; suitable as a jukebox because of playlists . Only Windows.
 
-#### Goatracker
+#### GoatTracker
 Tracker. Only Windows. 
 
 #### AIASS
