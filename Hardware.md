@@ -1,11 +1,11 @@
 ## Operating and safety information:
-* The SID chip produces heat, leave the flap of the TicTac candy box open when using it
-* Only connect the SIDBlaster with the USB cable if you really need it, unplug it if you don't need it. 
+* Plug and play is not possible, the SIDBlaster must be plugged in before using in an application. Also, do not unplug the SIDBlaster before you have finished the application.
+* When you are not using the SIDBlaster it is recommended to unplug the USB-connection since this prolongs the life of the SID-chip.
+* Since a SID-chip produces heat, use a heat-sink on the chip if possible and make sure there is sufficient ventilation (leave the flap of the Tic Tac candy box open).
 
 ## Connection and initial operation 
 * connect your SIDBlaster to a free port of your Windows computer, USB hubs cause problems
 * Connect the Audio-Out (at the front of the box) an amplifier or mixer console using an unsymmetrical (mono) cable. The second audio jack (at the back of the box) is an Audio-In.
-* The SIDBlaster is recognized as an “USB Serial Converter” with the USB controller. It may be recognized as a COMx: device with ports  (device manager). In this case, you can deactivate VCP in “Expanded”. With older versions of Windows, installation of a driver by FTDI may be necessary, available at  http://www.ftdichip.com/Drivers/D2XX.htm
 
 ## Change of SID-Chip:
 ### Voltage jumper 

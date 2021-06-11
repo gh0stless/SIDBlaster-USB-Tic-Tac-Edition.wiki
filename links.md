@@ -1,0 +1,13 @@
+- http://crazy-midi.de/
+- https://github.com/gh0stless/SIDBlaster-USB-Tic-Tac-Edition
+- https://github.com/gh0stless/SIDBlasterTool
+- https://github.com/gh0stless/sid-object
+- https://github.com/gh0stless/AIASS-for-MAX4LIVE
+- https://github.com/gh0stless/AIASS-Mono-VST
+- https://github.com/Galfodo/SIDBlasterUSB_HardSID-emulation-driver
+- https://vice-emu.sourceforge.io/
+- [https://www.acid64.com](https://www.acid64.com/)
+- http://www.gsldata.se/c64/spw/ (SIDPlay2)
+- https://haendel.ddns.net/~ken/ (JSIDPlay2)
+- https://sourceforge.net/projects/goattracker2/
+- https://www.facebook.com/groups/2305052182957954/
