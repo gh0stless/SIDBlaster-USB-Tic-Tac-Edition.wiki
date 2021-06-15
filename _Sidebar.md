@@ -1,8 +1,0 @@
-* [home](home)
-* [assembly instructions](assembly_instructions)
-* [hardware](hardware)
-* [software](software)
-     - [windows](Windows)
-     - [linux](Linux)
-     - [macos](MacOS)
-* [links](links)
